@@ -1,0 +1,4 @@
+interface:
+  display_name: "campus_prd_writer"
+  short_description: "面向高校教育行业 B 端软件产品经理的研发可执行 PRD 写作工作流。"
+  default_prompt: "帮我把一个模糊的高校教育软件产品需求，梳理为需求价值判断、业务流程、优化机会点、功能清单和研发可执行 PRD。"
